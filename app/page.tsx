@@ -9,6 +9,7 @@ export default function Home() {
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
             Create a professional, ATS-friendly resume tailored specifically for healthcare professionals
           </p>
+          <p className="mt-3 font-semibold">Made with ❤️ by <a href="https://murtazabaanihali.vercel.app" target="_blank">Murtaza Baanihali</a></p>
         </div>
         <DoctorProfileForm />
       </div>
