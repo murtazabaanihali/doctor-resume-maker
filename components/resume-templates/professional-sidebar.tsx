@@ -140,25 +140,6 @@ export function ProfessionalSidebarTemplate({
                             </div>
                         </div>
                     )}
-
-                    {/* Additional Details */}
-                    {(profile.specialization || profile.yearsOfExperience !== undefined) && (
-                        <div>
-                            <h3 className="text-sm font-bold text-white mb-4 pb-2 border-b border-slate-600 tracking-wider">
-                                DETAILS
-                            </h3>
-                            <div className="space-y-3 text-xs">
-                                {profile.yearsOfExperience !== undefined && (
-                                    <div>
-                                        <span className="text-slate-300 font-medium block">Experience</span>
-                                        <span className="text-slate-200">
-                                            {profile.yearsOfExperience} {profile.yearsOfExperience === 1 ? "year" : "years"}
-                                        </span>
-                                    </div>
-                                )}
-                            </div>
-                        </div>
-                    )}
                 </div>
 
                 {/* Main Content */}
